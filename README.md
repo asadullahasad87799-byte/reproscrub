@@ -57,7 +57,7 @@ python -m build
 pip install dist/reproscrub-1.0.0-py3-none-any.whl
 ```
 
-> **Note:** `reproscrub` is not yet published to PyPI; install from source or a locally built wheel for now. Once published, replace `YOUR_USERNAME` in repository URLs with your GitHub username or organization.
+> **Note:** `reproscrub` is not yet published to PyPI; install from source or a locally built wheel for now.
 
 You can also invoke it without installing the entry script:
 
@@ -210,11 +210,11 @@ assert restore_text(result.text, mapping).startswith("user=alice.dev@example.com
 
 ### Pre-commit hook
 
-Add to `.pre-commit-config.yaml` (replace `YOUR_USERNAME` with your GitHub username or organization once published):
+Add to `.pre-commit-config.yaml`:
 
 ```yaml
 repos:
-  - repo: https://github.com/YOUR_USERNAME/reproscrub
+  - repo: https://github.com/asadullahasad87799-byte/reproscrub
     rev: v1.0.0
     hooks:
       - id: reproscrub-verify
@@ -226,7 +226,7 @@ Paste this callout near the top of `.github/ISSUE_TEMPLATE/bug_report.md`:
 
 ```markdown
 > **Before pasting logs:** please scrub secrets and personal data locally with
-> [`reproscrub`](https://github.com/YOUR_USERNAME/reproscrub):
+> [`reproscrub`](https://github.com/asadullahasad87799-byte/reproscrub):
 >
 > ```bash
 > reproscrub app.log

@@ -10,7 +10,7 @@
 
 If you discover a security vulnerability — including a secret-leakage bug, ReDoS pattern, unsafe file rewrite, or report-output leak — **do not open a public GitHub issue with sensitive details**.
 
-Instead, report it privately via **GitHub Security Advisories** on the repository (once published at `https://github.com/YOUR_USERNAME/reproscrub/security/advisories/new`) or directly to the maintainer.
+Instead, report it privately via **GitHub Security Advisories** at `https://github.com/asadullahasad87799-byte/reproscrub/security/advisories/new` or directly to the maintainer.
 
 When submitting a report:
 
