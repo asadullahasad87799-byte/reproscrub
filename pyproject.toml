@@ -1,0 +1,46 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "reproscrub"
+version = "1.0.0"
+description = "Zero-dependency deterministic PII and secret redactor for bug reports, logs, and AI prompts."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+dependencies = []
+keywords = ["redaction", "pii", "secrets", "privacy", "logs", "cli", "security"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Intended Audience :: Information Technology",
+    "Intended Audience :: System Administrators",
+    "License :: OSI Approved :: Apache Software License",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3 :: Only",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Topic :: Security",
+    "Topic :: Software Development :: Quality Assurance",
+    "Topic :: Utilities",
+]
+
+[project.scripts]
+reproscrub = "reproscrub.cli:main"
+
+[project.urls]
+# Replace YOUR_USERNAME with your GitHub username or organization before publishing.
+Homepage = "https://github.com/YOUR_USERNAME/reproscrub"
+Repository = "https://github.com/YOUR_USERNAME/reproscrub"
+Issues = "https://github.com/YOUR_USERNAME/reproscrub/issues"
+
+[tool.setuptools]
+package-dir = { "" = "src" }
+
+[tool.setuptools.packages.find]
+where = ["src"]

@@ -1,0 +1,7 @@
+- id: reproscrub-verify
+  name: Verify no secrets or PII in text files (reproscrub)
+  description: Scans text files offline with reproscrub --verify and fails if potential secrets or PII are found.
+  entry: reproscrub --verify
+  language: python
+  types: [text]
+  exclude: ^examples/

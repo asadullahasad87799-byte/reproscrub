@@ -1,0 +1,10 @@
+2026-01-15T09:12:01Z INFO  auth: login succeeded user=alice.dev@example.com ip=203.0.113.42 internal_ip=10.0.1.24 tenant=CUST-004219
+2026-01-15T09:12:02Z DEBUG http: GET /v1/profile client_ipv6=2001:db8:85a3::8a2e:370:7334 phone=+1-202-555-0148
+2026-01-15T09:12:02Z DEBUG http: Authorization: Bearer fake-example-bearer-token-0001
+2026-01-15T09:12:03Z DEBUG http: Cookie: session_id=FAKE_SESSION_EXAMPLE_987654; theme=dark
+2026-01-15T09:12:03Z DEBUG auth: issued token=eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJmYWtlLXVzZXItMDAwIiwiaXNzIjoiZXhhbXBsZS5jb20iLCJub3RlIjoic3ludGhldGljIn0.FAKE_SIG_NOT_A_REAL_TOKEN_0000
+2026-01-15T09:12:04Z DEBUG proxy: Authorization: Basic ZmFrZS11c2VyOkZBS0UtUEFTUw==
+2026-01-15T09:12:05Z WARN  db: retrying postgres://app_user:FAKE_DB_PASS_EXAMPLE@db.example.internal:5432/orders (attempt 2/3)
+2026-01-15T09:12:06Z ERROR billing: charge failed user=alice.dev@example.com ip=203.0.113.42 card=4111-1111-1111-1111 ssn=123-45-6789
+2026-01-15T09:12:07Z INFO  audit: notified bob.ops@example.org from=198.51.100.17 alt_phone=(415) 555-0192
+2026-01-15T09:12:08Z ERROR cli: fallback login failed password=FAKE_DEMO_PASSWORD_123 api_key=FAKE_API_KEY_EXAMPLE_0001

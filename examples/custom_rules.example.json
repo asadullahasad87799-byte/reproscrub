@@ -1,0 +1,28 @@
+{
+  "mode": "placeholder",
+  "preserve_domains": false,
+  "preserve_rfc1918": true,
+  "allowlist_values": [
+    "oncall@example.net"
+  ],
+  "allowlist_patterns": [
+    "^192\\.0\\.2\\.\\d+$"
+  ],
+  "sensitive_keys": [
+    "internal_token",
+    "x_partner_secret",
+    "webhook_auth"
+  ],
+  "custom_rules": [
+    {
+      "id": "internal_customer_id",
+      "pattern": "\\bCUST-\\d{6}\\b",
+      "placeholder": "CUSTOMER_ID",
+      "category": "pii",
+      "severity": "medium",
+      "description": "Internal six-digit customer identifier"
+    }
+  ],
+  "disabled_rules": [],
+  "enabled_optional_rules": []
+}

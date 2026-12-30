@@ -1,0 +1,40 @@
+{
+  "event": "billing.charge_failed",
+  "service": "checkout-api",
+  "timestamp": "2026-01-15T09:12:06Z",
+  "environment": "staging",
+  "tenant_id": "CUST-004219",
+  "user": {
+    "id": "usr_00042",
+    "email": "alice.dev@example.com",
+    "phone": "+1-202-555-0148",
+    "ip_address": "203.0.113.42",
+    "ipv6": "2001:db8:85a3::8a2e:370:7334",
+    "ssn": "123-45-6789"
+  },
+  "payment": {
+    "card_number": "4111-1111-1111-1111",
+    "cvv": "000",
+    "currency": "USD",
+    "amount_cents": 4900
+  },
+  "request": {
+    "method": "POST",
+    "path": "/v1/charges",
+    "headers": {
+      "authorization": "Bearer fake-example-bearer-token-0001",
+      "cookie": "session_id=FAKE_SESSION_EXAMPLE_987654; theme=dark",
+      "x-api-key": "FAKE_API_KEY_EXAMPLE_0001"
+    }
+  },
+  "auth": {
+    "password": "FAKE_DEMO_PASSWORD_123",
+    "client_secret": "FAKE_CLIENT_SECRET_EXAMPLE",
+    "access_token": "eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJzdWIiOiJmYWtlLXVzZXItMDAwIiwiaXNzIjoiZXhhbXBsZS5jb20iLCJub3RlIjoic3ludGhldGljIn0.FAKE_SIG_NOT_A_REAL_TOKEN_0000"
+  },
+  "context": {
+    "db_dsn": "postgres://app_user:FAKE_DB_PASS_EXAMPLE@db.example.internal:5432/orders",
+    "message": "Retries exhausted for alice.dev@example.com; escalated to bob.ops@example.org from 198.51.100.17"
+  },
+  "internal_ticket_note": "Escalated to support tier 2 (no secret in this field)."
+}
